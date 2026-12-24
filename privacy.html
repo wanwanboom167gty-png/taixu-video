@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>影片製造機｜太虛藏象 · 隱私權政策</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">太虛藏象</a><nav aria-label="主要導覽"><a href="index.html">首頁</a><a href="privacy.html" aria-current="page">隱私權政策</a><a href="terms.html">服務條款</a></nav></header>
+<main><article class="paper"><small>影片製造機　／　2026 年 12 月 25 日草案</small><h1>隱私權政策</h1>
+<p>本政策說明「太虛藏象」頻道經營者在 Windows 電腦上使用影片製造機時，程式如何處理 Google 帳戶授權及 YouTube 資料。</p>
+<h2>授權範圍與用途</h2>
+<p>程式使用 YouTube API 服務。登入時，Google 會要求授予 <code>youtube.force-ssl</code> 權限，範圍包含查看、編輯及永久刪除影片、評價、留言與字幕。上傳字幕需要這項權限。現行上傳流程會讀取頻道名稱與 ID、傳送影片和相關資料、設定縮圖、加入字幕、查詢處理進度與公開狀態。程式沒有自動刪除影片或管理留言的功能。</p>
+<h2>哪些資料會離開電腦？</h2>
+<p>登入和更新授權時，程式與 Google 交換授權資訊。手動確認上傳或勾選自動上傳後，程式會將影片、標題、說明、標籤、公開設定、兒童內容與合成內容標示傳給 YouTube，並視設定和檔案是否存在傳送字幕及縮圖。影片的可見對象依 YouTube 實際套用的設定而定。</p>
+<p>上傳模組不會販售 Google 使用者資料，或將頻道授權交給廣告商或 AI 模型訓練服務。若選用外部 AI、查證、配音或素材服務，相關提示文字、腳本或搜尋詞可能送至所選服務。請勿在這些欄位填入授權憑證或私人資料。</p>
+<h2>本機保存與期限</h2>
+<ul>
+<li>程式以 Windows 使用者帳戶加密保存在 <code>data/youtube_auth.dat</code> 的用戶端資訊、更新權杖、頻道名稱及 ID，方便下次登入。短效存取權杖留在程式記憶體中。</li>
+<li>作品資料夾的 <code>_youtube.json</code> 保存頻道與影片 ID、檔案識別資料、字幕和縮圖狀態，供續傳和避免重複上傳。上傳期間也可能保存續傳網址及影片設定。這些紀錄會保留至手動清除或被覆寫。</li>
+<li><code>data/logs/app.log</code> 及其輪替備份可能記錄檔名、影片 ID 和錯誤。主檔約達 2 MB 時輪替，最多保留三份備份。下載的 OAuth JSON 另存於下載資料夾，請妥善保管。</li>
+</ul>
+<h2>如何撤銷授權與刪除資料</h2>
+<ol>
+<li>先停止上傳，在「設定 → 上傳到 YouTube」按「登出」。程式會移除本機頻道資料和更新權杖、保留用戶端設定，並嘗試向 Google 撤銷授權。</li>
+<li>前往 <a href="https://security.google.com/settings/security/permissions">Google 帳戶權限頁</a>，確認已移除對應應用程式的存取權。只在 Google 撤銷權限時，電腦上的檔案仍須另外清除。</li>
+<li>關閉程式後，若要清除全部本機 YouTube 授權與紀錄，請刪除上述授權檔、各作品的 <code>_youtube.json</code>、相關日誌和備份，以及不再需要的下載憑證。移除上傳紀錄後，程式可能再次上傳相同影片。</li>
+</ol>
+<p>已上傳的影片和字幕由 YouTube 保存，可到 <a href="https://studio.youtube.com/">YouTube Studio</a> 管理或刪除。撤銷登入不會刪除已上傳的作品。</p>
+<h2>政策與聯絡方式</h2>
+<p>Google 如何處理資料，請參閱 <a href="https://policies.google.com/privacy?hl=zh-TW">Google 隱私權政策</a>。如有資料使用或刪除問題，請聯絡頻道經營者。</p>
+<p>隱私權聯絡信箱：<a href="mailto:wanwanboom167gty@gmail.com">wanwanboom167gty@gmail.com</a></p></article></main>
+<footer>太虛藏象 · 影片製造機 <a href="https://www.youtube.com/@TaiXuCangXiang">前往 YouTube 頻道 ↗</a></footer>
+</body></html>

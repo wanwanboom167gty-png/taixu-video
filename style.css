@@ -1,0 +1,71 @@
+﻿:root {
+  color-scheme: dark;
+  --ink: #09191e;
+  --line: #365052;
+  --gold: #ebc68c;
+  --paper: #fff6e7;
+}
+* { box-sizing: border-box }
+body {
+  margin: auto;
+  width: min(1120px, 88%);
+  background: radial-gradient(ellipse at 82% 15%, #173b40, transparent 48%), var(--ink);
+  color: #cfdbd9;
+  font: 17px/1.95 "Microsoft JhengHei", sans-serif;
+}
+a { color: var(--gold); text-underline-offset: .28em }
+a:hover, a:focus-visible { color: white }
+header, footer, nav { display: flex; align-items: center; gap: 1.6rem }
+header, footer { justify-content: space-between; padding: 24px 0; flex-wrap: wrap }
+header { border-bottom: 1px solid var(--line) }
+footer { border-top: 1px solid var(--line); font-size: .9rem }
+header a, footer a { text-decoration: none }
+nav a { font-size: .92rem; color: #cfdbd9 }
+nav a[aria-current] { color: var(--gold); border-bottom: 1px solid }
+h1,h2,h3,.brand { font-family: "Noto Serif TC","PMingLiU",serif; color: var(--paper); line-height: 1.45 }
+.brand { font-size: 1.5rem; letter-spacing: .22em; font-weight: bold }
+small { color: var(--gold); letter-spacing: .09em }
+h1 { font-size: clamp(2rem,5vw,3.6rem); margin: 22px 0; letter-spacing: .06em }
+.hero h1 { font-size: clamp(2.6rem,6vw,5rem) }
+h2 { font-size: 1.7rem; margin: 0 0 1em }
+h3 { font-size: 1.32rem; color: var(--gold); margin: 0 }
+.hero { display:grid; grid-template-columns: 1.2fr 1fr; gap: 6%; align-items:center; padding: 66px 0 }
+.hero p { max-width: 32em; font-size: 1.1rem }
+.action { display: inline-block; margin-top: 16px; font-size: 1rem }
+.sky {
+  aspect-ratio: 1;
+  width: 96%;
+  position: relative;
+  background: radial-gradient(circle, #f6bf6222, transparent 60%);
+}
+.sky::before, .sky::after, .orbit, .moon { position:absolute; content:""; border-radius:50% }
+.sky::before { inset: 8%; border:1px solid #e8bb755e; outline: 1px dashed #d4bc865c; outline-offset: 9px }
+.sky::after { inset: 20%; border: 1px solid #efcf8f77; box-shadow: 0 0 0 24px #aec8b609 }
+.orbit { inset: 33% 0; border: 1px solid #ebc68c99; transform: rotate(-32deg) }
+.orbit::after {
+  content:""; position:absolute; left: 49%; top: -5px; width: 10px; height: 10px;
+  background: var(--gold); border-radius: 50%; box-shadow: 0 0 16px #ffe0ad;
+}
+.moon {
+  inset: 28%;
+  background: radial-gradient(circle at 67% 37%, #113137 0%, #17373b 55%, #ffedc8 56%, #c48d55 83%);
+  box-shadow: 0 0 40px #fcce792c;
+}
+.steps,.note { border-top:1px solid var(--line); padding: 48px 0 }
+.columns { display: grid; grid-template-columns: repeat(3,1fr); gap: 5% }
+.note p { max-width: 48em }
+.paper { max-width: 760px; margin: 60px auto 80px; overflow-wrap: anywhere }
+.paper h2 { margin: 2em 0 .5em; font-size: 1.45rem; color: var(--gold) }
+li { margin: .8em 0 }
+ul,ol { padding-left: 1.6em }
+code { color: #f1d6ac; font-size: .92em }
+.draft { border-left: 3px solid var(--gold); padding-left: 1em; color: var(--gold) }
+@media(max-width:760px){
+  header,footer { gap: 12px; flex-direction: column; align-items: flex-start }
+  nav { gap: 1.2rem }
+  .hero,.columns { grid-template-columns:1fr; gap: 20px }
+  .hero,.steps,.note { padding: 32px 0 }
+  .sky { width: min(74%,280px); margin:auto }
+  .paper { margin: 32px auto }
+  .hero p,body { font-size: 16px }
+}
